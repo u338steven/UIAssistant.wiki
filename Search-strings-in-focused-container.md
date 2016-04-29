@@ -1,0 +1,1 @@
+![Search strings in focused container](./images/demo/search_focusedcontainer.gif)
