@@ -1,0 +1,1 @@
+![Enumerate widgets in current window](./images/demo/hah_window.gif)
