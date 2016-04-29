@@ -1,0 +1,1 @@
+![Enumerate divided screen elements](./images/demo/hah_divided.gif)
