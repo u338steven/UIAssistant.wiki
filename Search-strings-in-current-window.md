@@ -1,0 +1,1 @@
+![Search strings in current window](./images/demo/search_texts.gif)
