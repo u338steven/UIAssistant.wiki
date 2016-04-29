@@ -1,0 +1,1 @@
+![Search commands in current window](./images/demo/search_command.gif)
