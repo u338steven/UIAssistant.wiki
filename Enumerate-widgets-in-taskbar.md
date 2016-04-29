@@ -1,0 +1,1 @@
+![Enumerate widgets in taskbar](./images/demo/hah_taskbar.gif)
