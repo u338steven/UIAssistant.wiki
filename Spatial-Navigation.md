@@ -4,10 +4,7 @@ Default spatial navigation keybindings are unset, so you should set in the setti
 
 e.g.
 
-- Control + Shift + H: sn Left
-- Control + Shift + J: sn Down
-- Control + Shift + K: sn Up
-- Control + Shift + L: sn Right
+![Spatial Navigation Keybindings](./images/sn_settings.png)
 
 # Command
 
